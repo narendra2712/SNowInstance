@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Access trivia API</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>2wEpGmW4v4v2gZVMLoxnTn9DcfK3TgYb+kyn0AmJmy8=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1296061_trivia_0.trivia user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>trivia user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-06 07:16:15</sys_created_on>
+        <sys_id>99515dffc3684bd0d9187a94e4013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1296061_trivia_0.trivia user</sys_name>
+        <sys_package display_value="Trivia Ihub" source="x_1296061_trivia_0">85511dffc3684bd0d9187a94e4013152</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Trivia Ihub">85511dffc3684bd0d9187a94e4013152</sys_scope>
+        <sys_update_name>sys_user_role_99515dffc3684bd0d9187a94e4013114</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-06 07:16:15</sys_updated_on>
+    </sys_user_role>
+</record_update>
